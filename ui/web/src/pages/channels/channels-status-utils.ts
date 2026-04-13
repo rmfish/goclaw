@@ -12,6 +12,7 @@ export const channelTypeLabels: Record<string, string> = {
   discord: "Discord",
   slack: "Slack",
   feishu: "Feishu / Lark",
+  wechat: "WeChat",
   zalo_oa: "Zalo OA",
   zalo_personal: "Zalo Personal",
   whatsapp: "WhatsApp",
@@ -78,7 +79,7 @@ export function getChannelStatusFallback(
     return null;
   }
 
-  if (instance.channel_type === "zalo_personal") {
+  if (instance.channel_type === "zalo_personal" || instance.channel_type === "wechat") {
     return {
       enabled: true,
       running: false,

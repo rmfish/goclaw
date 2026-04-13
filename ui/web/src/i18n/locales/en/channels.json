@@ -416,6 +416,10 @@
       "createLabel": "Create & Authenticate",
       "formBanner": "After creating, you'll authenticate via QR code and configure allowed users."
     },
+    "wechat": {
+      "createLabel": "Create & Scan QR",
+      "formBanner": "After creating, scan the QR code with WeChat to authenticate."
+    },
     "whatsapp": {
       "createLabel": "Create & Scan QR",
       "formBanner": "After creating, scan the QR code with WhatsApp to authenticate."
@@ -444,6 +448,21 @@
     "failedCreate": "Failed to create channel",
     "failedUpdate": "Failed to update channel",
     "failedDelete": "Failed to delete channel"
+  },
+  "wechat": {
+    "loginSuccessLoading": "✅ WeChat connected! Loading channel...",
+    "waitingForQr": "Waiting for QR code...",
+    "scanHint": "Open WeChat and scan this QR code with the in-app scanner.",
+    "initializing": "Initializing...",
+    "skip": "Skip",
+    "retry": "Retry",
+    "close": "Close",
+    "reauthTitle": "Link WeChat — {{name}}",
+    "reauthDescription": "Scan the QR code with WeChat to link your device.",
+    "alreadyLinked": "✅ Device already linked",
+    "alreadyLinkedDetail": "WeChat is connected. To link a different device, click Re-link.",
+    "relinkDevice": "Re-link Device",
+    "connectedSuccess": "✅ WeChat connected successfully!"
   },
   "zalo": {
     "allowedUsers": "Allowed Users",

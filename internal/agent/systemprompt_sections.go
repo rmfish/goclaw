@@ -449,11 +449,11 @@ func buildRuntimeSection(cfg SystemPromptConfig) []string {
 // Zalo does not render any markup, so we instruct the model to use plain text.
 func buildChannelFormattingHint(channelType string) []string {
 	switch channelType {
-	case "zalo", "zalo_personal":
+	case "zalo", "zalo_personal", "wechat":
 		return []string{
 			"## Output Formatting",
 			"",
-			"This channel (Zalo) does NOT support any text formatting — no Markdown, no HTML, no bold/italic/code.",
+			"This channel does NOT support any text formatting — no Markdown, no HTML, no bold/italic/code.",
 			"Always respond in clean plain text. Do not use **, __, `, ```, #, > or any markup syntax.",
 			"For lists use simple dashes or bullets (•). For code, just paste the code as-is without fencing.",
 			"",

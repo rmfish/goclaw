@@ -420,6 +420,19 @@ func TestBuildChannelRemediationUsesRealOperatorTargets(t *testing.T) {
 			wantTarget: ChannelRemediationTargetReauth,
 		},
 		{
+			name: "wechat auth reauthenticates",
+			snapshot: NewChannelHealthForType(
+				TypeWeChat,
+				ChannelHealthStateFailed,
+				"WeChat login failed",
+				"session expired",
+				ChannelFailureKindAuth,
+				false,
+			),
+			wantCode:   ChannelRemediationCodeReauth,
+			wantTarget: ChannelRemediationTargetReauth,
+		},
+		{
 			name: "missing credentials opens credentials",
 			snapshot: NewChannelHealthForType(
 				TypeSlack,

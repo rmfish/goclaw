@@ -68,6 +68,7 @@ export const credentialsSchema: Record<string, FieldDef[]> = {
     { key: "webhook_secret", label: "Webhook Secret", type: "password" },
   ],
   zalo_personal: [],
+  wechat: [],
   whatsapp: [],
   facebook: [
     { key: "page_access_token", label: "Page Access Token", type: "password", required: true, help: "From Facebook Developer Console → Your App → Messenger → Page Access Token" },
@@ -154,6 +155,11 @@ export const configSchema: Record<string, FieldDef[]> = {
     { key: "group_policy", label: "Group Policy", type: "select", options: groupPolicyOptions, defaultValue: "allowlist" },
     { key: "require_mention", label: "Require @mention in groups", type: "boolean", defaultValue: true },
     { key: "allow_from", label: "Allowed Users", type: "tags", help: "Zalo user IDs or group IDs" },
+    { key: "block_reply", label: "Block Reply", type: "select", options: blockReplyOptions, defaultValue: "inherit", help: "Deliver intermediate text during tool iterations" },
+  ],
+  wechat: [
+    { key: "dm_policy", label: "DM Policy", type: "select", options: dmPolicyOptions, defaultValue: "pairing" },
+    { key: "allow_from", label: "Allowed Users", type: "tags", help: "WeChat user IDs" },
     { key: "block_reply", label: "Block Reply", type: "select", options: blockReplyOptions, defaultValue: "inherit", help: "Deliver intermediate text during tool iterations" },
   ],
   whatsapp: [
@@ -252,6 +258,11 @@ export const wizardConfig: Partial<Record<string, WizardConfig>> = {
     createLabel: "wizard.zaloPersonal.createLabel",
     formBanner: "wizard.zaloPersonal.formBanner",
     excludeConfigFields: ["allow_from"],
+  },
+  wechat: {
+    steps: ["auth"],
+    createLabel: "wizard.wechat.createLabel",
+    formBanner: "wizard.wechat.formBanner",
   },
   whatsapp: {
     steps: ["auth"],

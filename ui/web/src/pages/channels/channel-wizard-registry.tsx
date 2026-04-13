@@ -48,12 +48,15 @@ export interface ReauthDialogProps {
 
 import { ZaloAuthStep, ZaloConfigStep, ZaloEditConfig } from "./zalo/zalo-wizard-steps";
 import { ZaloPersonalQRDialog } from "./zalo/zalo-personal-qr-dialog";
+import { WeChatAuthStep } from "./wechat/wechat-wizard-steps";
+import { WeChatReauthDialog } from "./wechat/wechat-reauth-dialog";
 import { WhatsAppAuthStep } from "./whatsapp/whatsapp-wizard-steps";
 import { WhatsAppReauthDialog } from "./whatsapp/whatsapp-reauth-dialog";
 
 // --- Component registries ---
 
 export const wizardAuthSteps: Record<string, ComponentType<WizardAuthStepProps>> = {
+  wechat: WeChatAuthStep,
   zalo_personal: ZaloAuthStep,
   whatsapp: WhatsAppAuthStep,
 };
@@ -68,6 +71,7 @@ export const wizardEditConfigs: Record<string, ComponentType<WizardEditConfigPro
 
 /** Re-auth dialogs for re-authentication from the channels table */
 export const reauthDialogs: Record<string, ComponentType<ReauthDialogProps>> = {
+  wechat: WeChatReauthDialog,
   zalo_personal: ZaloPersonalQRDialog,
   whatsapp: WhatsAppReauthDialog,
 };

@@ -5,6 +5,7 @@ export const CHANNEL_TYPES = [
   { value: "pancake", label: "Pancake (pages.fm)" },
   { value: "slack", label: "Slack" },
   { value: "telegram", label: "Telegram" },
+  { value: "wechat", label: "WeChat" },
   { value: "whatsapp", label: "WhatsApp" },
   { value: "zalo_oa", label: "Zalo OA" },
   { value: "zalo_personal", label: "Zalo Personal" },

@@ -288,7 +288,7 @@ func buildChannelRemediation(snapshot ChannelHealth) *ChannelRemediation {
 
 	switch snapshot.FailureKind {
 	case ChannelFailureKindAuth:
-		if snapshot.ChannelType == TypeZaloPersonal {
+		if snapshot.ChannelType == TypeZaloPersonal || snapshot.ChannelType == TypeWeChat {
 			return &ChannelRemediation{
 				Code:     ChannelRemediationCodeReauth,
 				Headline: "Reconnect the channel session",

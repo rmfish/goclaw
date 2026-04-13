@@ -331,6 +331,10 @@
       "createLabel": "Tạo & Xác thực",
       "formBanner": "Sau khi tạo, bạn sẽ xác thực bằng mã QR và cấu hình người dùng được phép."
     },
+    "wechat": {
+      "createLabel": "Tạo & Quét QR",
+      "formBanner": "Sau khi tạo, quét mã QR bằng WeChat để xác thực."
+    },
     "whatsapp": {
       "createLabel": "Tạo & Quét QR",
       "formBanner": "Sau khi tạo, quét mã QR bằng WhatsApp để xác thực."
@@ -359,6 +363,21 @@
     "failedCreate": "Không thể tạo channel",
     "failedUpdate": "Không thể cập nhật channel",
     "failedDelete": "Không thể xóa channel"
+  },
+  "wechat": {
+    "loginSuccessLoading": "✅ Đã kết nối WeChat! Đang tải channel...",
+    "waitingForQr": "Đang chờ mã QR...",
+    "scanHint": "Mở WeChat và dùng trình quét trong ứng dụng để quét mã QR này.",
+    "initializing": "Đang khởi tạo...",
+    "skip": "Bỏ qua",
+    "retry": "Thử lại",
+    "close": "Đóng",
+    "reauthTitle": "Liên kết WeChat — {{name}}",
+    "reauthDescription": "Quét mã QR bằng WeChat để liên kết thiết bị.",
+    "alreadyLinked": "✅ Thiết bị đã được liên kết",
+    "alreadyLinkedDetail": "WeChat đã kết nối. Để liên kết thiết bị khác, nhấn Liên kết lại.",
+    "relinkDevice": "Liên kết lại",
+    "connectedSuccess": "✅ Kết nối WeChat thành công!"
   },
   "zalo": {
     "allowedUsers": "Người dùng được phép",

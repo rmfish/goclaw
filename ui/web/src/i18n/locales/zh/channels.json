@@ -331,6 +331,10 @@
       "createLabel": "创建并认证",
       "formBanner": "创建后，您将通过二维码进行认证并配置允许的用户。"
     },
+    "wechat": {
+      "createLabel": "创建并扫码",
+      "formBanner": "创建后，请用微信扫描二维码完成认证。"
+    },
     "whatsapp": {
       "createLabel": "创建并扫码",
       "formBanner": "创建后，请用 WhatsApp 扫描二维码完成认证。"
@@ -359,6 +363,21 @@
     "failedCreate": "创建Channel失败",
     "failedUpdate": "更新Channel失败",
     "failedDelete": "删除Channel失败"
+  },
+  "wechat": {
+    "loginSuccessLoading": "✅ 微信已连接！正在加载 channel...",
+    "waitingForQr": "正在等待二维码...",
+    "scanHint": "请打开微信，使用应用内扫码功能扫描此二维码。",
+    "initializing": "初始化中...",
+    "skip": "跳过",
+    "retry": "重试",
+    "close": "关闭",
+    "reauthTitle": "连接微信 — {{name}}",
+    "reauthDescription": "使用微信扫描二维码以连接设备。",
+    "alreadyLinked": "✅ 设备已连接",
+    "alreadyLinkedDetail": "微信已连接。如需连接其他设备，请点击【重新连接】。",
+    "relinkDevice": "重新连接",
+    "connectedSuccess": "✅ 微信连接成功！"
   },
   "zalo": {
     "allowedUsers": "允许的用户",
